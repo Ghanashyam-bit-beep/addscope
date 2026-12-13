@@ -1,0 +1,342 @@
+{
+  "input": "dataset/sample_marketing_requests.csv",
+  "output": "sample_agent_output.csv",
+  "requests": 37,
+  "elapsed_seconds": 5.37,
+  "trace": "/home/ghanashyam/everything/testing/adscope-project-built/code/traces/run_20261212_230751.jsonl",
+  "actions": [
+    {
+      "case_id": "case_01",
+      "retrieved_scopes": 2,
+      "eligible_scopes": 2,
+      "candidate_pairs": 4,
+      "ml_predictions": 4,
+      "allocations": 2,
+      "evidence_records": 23
+    },
+    {
+      "case_id": "case_02",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 10,
+      "ml_predictions": 10,
+      "allocations": 2,
+      "evidence_records": 80
+    },
+    {
+      "case_id": "case_03",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 10,
+      "ml_predictions": 10,
+      "allocations": 1,
+      "evidence_records": 80
+    },
+    {
+      "case_id": "case_04",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 10,
+      "ml_predictions": 10,
+      "allocations": 1,
+      "evidence_records": 112
+    },
+    {
+      "case_id": "case_05",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 10,
+      "ml_predictions": 10,
+      "allocations": 2,
+      "evidence_records": 120
+    },
+    {
+      "case_id": "case_06",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 64
+    },
+    {
+      "case_id": "case_07",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 80
+    },
+    {
+      "case_id": "case_08",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 10,
+      "ml_predictions": 10,
+      "allocations": 1,
+      "evidence_records": 96
+    },
+    {
+      "case_id": "case_09",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 64
+    },
+    {
+      "case_id": "case_10",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 96
+    },
+    {
+      "case_id": "case_11",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 64
+    },
+    {
+      "case_id": "case_12",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 96
+    },
+    {
+      "case_id": "case_13",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 65
+    },
+    {
+      "case_id": "case_14",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 10,
+      "ml_predictions": 10,
+      "allocations": 2,
+      "evidence_records": 80
+    },
+    {
+      "case_id": "case_15",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 1,
+      "evidence_records": 64
+    },
+    {
+      "case_id": "case_16",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 3,
+      "evidence_records": 97
+    },
+    {
+      "case_id": "case_17",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 67
+    },
+    {
+      "case_id": "case_18",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 64
+    },
+    {
+      "case_id": "case_19",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 1,
+      "evidence_records": 96
+    },
+    {
+      "case_id": "case_20",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 10,
+      "ml_predictions": 10,
+      "allocations": 2,
+      "evidence_records": 80
+    },
+    {
+      "case_id": "case_21",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 64
+    },
+    {
+      "case_id": "case_22",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 64
+    },
+    {
+      "case_id": "case_23",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 10,
+      "ml_predictions": 10,
+      "allocations": 1,
+      "evidence_records": 80
+    },
+    {
+      "case_id": "case_24",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 96
+    },
+    {
+      "case_id": "case_25",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 1,
+      "evidence_records": 96
+    },
+    {
+      "case_id": "case_26",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 3,
+      "evidence_records": 97
+    },
+    {
+      "case_id": "case_27",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 80
+    },
+    {
+      "case_id": "case_28",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 96
+    },
+    {
+      "case_id": "case_29",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 1,
+      "evidence_records": 64
+    },
+    {
+      "case_id": "case_30",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 96
+    },
+    {
+      "case_id": "case_31",
+      "retrieved_scopes": 4,
+      "eligible_scopes": 2,
+      "candidate_pairs": 8,
+      "ml_predictions": 8,
+      "allocations": 2,
+      "evidence_records": 96
+    },
+    {
+      "case_id": "case_32",
+      "retrieved_scopes": 1,
+      "eligible_scopes": 1,
+      "candidate_pairs": 2,
+      "ml_predictions": 2,
+      "allocations": 1,
+      "evidence_records": 10
+    },
+    {
+      "case_id": "case_33",
+      "retrieved_scopes": 1,
+      "eligible_scopes": 1,
+      "candidate_pairs": 1,
+      "ml_predictions": 1,
+      "allocations": 1,
+      "evidence_records": 4
+    },
+    {
+      "case_id": "case_34",
+      "retrieved_scopes": 1,
+      "eligible_scopes": 1,
+      "candidate_pairs": 1,
+      "ml_predictions": 1,
+      "allocations": 0,
+      "evidence_records": 8
+    },
+    {
+      "case_id": "case_35",
+      "retrieved_scopes": 1,
+      "eligible_scopes": 1,
+      "candidate_pairs": 2,
+      "ml_predictions": 2,
+      "allocations": 1,
+      "evidence_records": 10
+    },
+    {
+      "case_id": "case_636",
+      "retrieved_scopes": 1,
+      "eligible_scopes": 1,
+      "candidate_pairs": 2,
+      "ml_predictions": 2,
+      "allocations": 1,
+      "evidence_records": 9
+    },
+    {
+      "case_id": "case_637",
+      "retrieved_scopes": 1,
+      "eligible_scopes": 1,
+      "candidate_pairs": 2,
+      "ml_predictions": 2,
+      "allocations": 1,
+      "evidence_records": 9
+    }
+  ]
+}
