@@ -126,12 +126,6 @@ AdScope explores how machine learning, evidence-based decision-making, and deter
 
 It is a prototype intended to demonstrate an approach to intelligent marketing budget allocation, with further validation and improvements needed before production deployment.
 
-## Author
-
-**Ghanashyam B**  
-B.Tech – Artificial Intelligence and Data Science
-
-GitHub: [Ghanashyam-bit-beep](https://github.com/Ghanashyam-bit-beep)
 
 ---
 
